@@ -77,6 +77,7 @@ Read any curl-to-shell script before running it.
   Git and the official Cordn client do the network and encryption
   work, Blood does the logic. Blood 0.0.23, tests 14/14, running
   here as a systemd service since 26 Dec 2026.
+- [Blood Probe](https://github.com/liqdmetal/blood-probe) - Experimental Python and Blood toolkit for comparing compiler releases, isolating package regressions and replaying fixes offline.
 
 ## Community
 
